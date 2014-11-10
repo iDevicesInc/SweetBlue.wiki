@@ -1,1 +1,1 @@
-Welcome to the SweetBlue wiki!
+Welcome to the sweet SweetBlue wiki!
