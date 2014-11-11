@@ -16,4 +16,4 @@ We are also happy to accept pull requests after a Contributor License Agreement 
 We really don't know.
 
 ### I have a question not covered here.
-We are always scanning StackOverflow and the Internets at large. Post a question somewhere and we will find you. You may also e-mail SweetBlue@idevicesinc.com. We will be setting up our own forum soon as well.
+We are always scanning StackOverflow and the Internets at large. Post a question somewhere and we will find you. We will also be setting up our own forum soon but in the meantime you may e-mail SweetBlue@idevicesinc.com as well.
