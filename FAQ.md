@@ -4,11 +4,11 @@ Frequently Asked Questions
 ### What open-source license is SweetBlue released under?
 It is released under the [GPLv3](http://www.gnu.org/copyleft/gpl.html). In a nutshell this means that whatever project you're developing using SweetBlue also has to be released under the GPLv3. However we *do* offer proprietary licenses suitable for most commercial projects. Please visit http://idevicesinc.com/sweetblue for more information.
 
-### Why the name "Sweet Blue"?
-It's a play on Android's convention of naming OS releases after sweet foods. Oh, and every other possible play on the words Bluetooth and Android were already taken by other companies or open source projects.
-
 ### Is the code released under the proprietary licenses different?
 No, the codebase for now is identical. The proprietary licenses simply allow you to use SweetBlue in closed-source projects. We currently have private extensions that may get expanded upon and released under a proprietary license based on demand.
+
+### Why the name "Sweet Blue"?
+It's a play on Android's convention of naming OS releases after sweet foods. Oh, and every other possible play on the words Bluetooth and Android were already taken by other companies or open source projects.
 
 ### How can I contribute?
 It's impossible to test against every combination of Android phone, OS version, BLE hardware/firmware, etc., so flushing out those fringe cases that we haven't found yet is very helpful. If you've found a bug in the underlying stack that SweetBlue isn't accounting for (or of course a bug in SweetBlue itself) please post an [issue](https://github.com/iDevicesInc/SweetBlue/issues). We are open to working with you to ship actual hardware back and forth or purchase it if necessary.
