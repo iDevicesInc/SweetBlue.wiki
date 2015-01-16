@@ -18,8 +18,5 @@ It's impossible to test against every combination of Android phone, OS version, 
 
 We are also happy to accept pull requests after a Contributor License Agreement is signed. Please e-mail SweetBlue@idevicesinc.com for more details.
 
-### Why is Android BLE so problematic?
-We really don't know.
-
 ### I have a question not covered here.
 We are always scanning StackOverflow and the Internets at large. Post a question somewhere and we will find you. We will also be setting up our own Q&A forum soon but in the meantime you may e-mail SweetBlue@idevicesinc.com as well.
