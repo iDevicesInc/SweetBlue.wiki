@@ -8,7 +8,7 @@ It is released under the [GPLv3](http://www.gnu.org/copyleft/gpl.html). In a nut
 No, the codebase for now is identical. The proprietary licenses simply allow you to use SweetBlue in closed-source projects. We currently have private extensions that may get expanded upon and released under a proprietary license based on demand.
 
 ### How do you release new versions?
-We use the popular [Semantic Versioning](http://semver.org/) and release any new version that you would care about [here](https://github.com/iDevicesInc/SweetBlue/releases). If you have purchased a proprietary license then we will e-mail you (if opted in) whenever a new release is available. We strive to keep the master branch stable but keeping up with the latest commits isn't necessary. The [API docs](http://idevicesinc.com/sweetblue/docs/api/) will always reflect the latest commit in master.
+We use the popular [Semantic Versioning](http://semver.org/) scheme and release any new version that you would care about [here](https://github.com/iDevicesInc/SweetBlue/releases). If you have purchased a proprietary license then we will e-mail you (if opted in) whenever a new release is available. We strive to keep the master branch stable but keeping up with the latest commits isn't necessary. The [API docs](http://idevicesinc.com/sweetblue/docs/api/) will always reflect the latest commit in master.
 
 ### Why the name "Sweet Blue"?
 It's a play on Android's convention of naming OS releases after sweet foods. Oh, and every other possible play on the words Bluetooth and Android was already taken by other companies or open source projects.
