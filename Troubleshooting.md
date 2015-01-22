@@ -3,7 +3,7 @@ Developing a BLE application on Android can be frustrating even under the best o
  * Restarting the peripheral hardware can also a good step to perform regularly. Factory reset and take out batteries for a second or two to be sure.
  * `BleManager` has a `dropTacticalNuke()` method that can help alleviate certain issues. You may want to attach this method to a button in your app in a "Settings" or "Help" screen.
  * Make sure you're using the latest version of SweetBlue. New Android phones are always coming out and we're always finding new quirks that SweetBlue can cleanly work around under the hood. For end-users, make sure they're on the latest version of your app.
- * Make sure the device you're trying to connect to is actually advertising. Often this means some kind of blinking light on the hardware.
+ * Make sure the device you're trying to connect to is actually in an advertising/connectable mode. Often this means some kind of blinking light on the hardware.
  * Stop all other bluetooth apps on the phone. The radio can get overloaded pretty easily.
  * Make sure the batteries in your peripheral are fresh.
  * Make sure phone and device are physically close together.
