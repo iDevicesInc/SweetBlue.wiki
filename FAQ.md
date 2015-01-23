@@ -16,7 +16,10 @@ It's a play on Android's convention of naming OS releases after sweet foods. Oh,
 ### How can I contribute?
 It's impossible to test against every combination of Android phone, OS version, BLE hardware/firmware, etc., so flushing out those fringe cases that we haven't found yet is very helpful. If you've found a bug in the underlying stack that SweetBlue isn't accounting for (or of course a bug in SweetBlue itself) please post an [issue](https://github.com/iDevicesInc/SweetBlue/issues). We are open to working with you to ship actual hardware back and forth or purchase it if necessary.
 
-We are also happy to accept pull requests after a Contributor License Agreement is signed. Please e-mail SweetBlue@idevicesinc.com for more details.
+We are also happy to accept pull requests after a Contributor License Agreement is signed. Please e-mail [SweetBlue@idevicesinc.com](SweetBlue@idevicesinc.com) for more details.
+
+### How do I report bugs or request features?
+You may use our [Issue Tracker](https://github.com/iDevicesInc/SweetBlue/issues) and/or e-mail us at [SweetBlue@idevicesinc.com](SweetBlue@idevicesinc.com).
 
 ### I have a question not covered here.
 We are always scanning StackOverflow and the Internets at large. Post a question somewhere and we will find you. We will also be setting up our own Q&A forum soon but in the meantime you may e-mail SweetBlue@idevicesinc.com as well.
