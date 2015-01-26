@@ -8,8 +8,8 @@ Developing a BLE application on Android can be frustrating even under the best o
  * Make sure the batteries in your peripheral are fresh.
  * Make sure phone and device are physically close together.
  * Try to connect in low interference areas, for example go outside away from lots of metal and other electronic devices.
- * Make sure device isn’t connected to another phone already. By default SweetBlue is aggressive about staying connected and reconnecting so you have to make sure other apps on other phones aren't stealing your thunder.
+ * Make sure the peripheral device isn’t connected to another phone already. By default SweetBlue is aggressive about staying connected and reconnecting so you have to make sure other apps on other phones aren't stealing your thunder.
  * Mostly for end-users, make sure they're on the latest firmware version.
- * You can try reinstalling the app but there's no obvious issue this would solve (besides perhaps customer thinking they are on the latest version of app when they’re not).
- * Anecdotal evidence suggests that turning off WiFi can help stability. This hasn't been observed directly but you may try it and, if it helps, add custom logic to your app to manage WiFi state at the user's consent. If you have unequivocally observed WiFi hurting BLE stability, please let us know. It would bolster support for implenting [this feature](https://github.com/iDevicesInc/SweetBlue/issues/16).
+ * You can also have end-users try reinstalling the app, but there's no obvious issue this would solve (besides perhaps customer thinking they are on the latest version of app when they’re not).
+ * Anecdotal evidence suggests that turning off WiFi can help stability. This hasn't been observed by us directly but you may try it and, if it helps, add custom logic to your app to manage WiFi state at the user's consent. If you have unequivocally observed WiFi hurting BLE stability, please let us know. It would bolster support for implenting [this feature](https://github.com/iDevicesInc/SweetBlue/issues/16).
  * If all else fails, try to connect to your peripheral using another phone or tablet. Even try on an iOS device. [LightBlue](https://itunes.apple.com/us/app/lightblue-bluetooth-low-energy/id557428110?mt=8) is a good utility app. This just helps pares down the possibilities of what could be wrong.
