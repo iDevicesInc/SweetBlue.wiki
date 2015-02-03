@@ -2,7 +2,7 @@ This document enumerates some of the conventions this library follows. It's half
 
 ####`null` Is Bad
 
-Wherever possible we return a non-null "dummy" value in place of returning Java's `null`. Some examples of this are empty strings, empty arrays, and even `enum` objects with `NULL` entries. We believe this makes the API more explicit and self-documenting, nudging you to deal with edge cases more appropriately while cutting down on the dreaded `NullPointerException`.
+Wherever possible we return a non-null "dummy" value in place of returning Java's `null`. Some examples of this are empty strings, empty arrays, and even `enum` definitions with `NULL` entries. We believe this makes the API more explicit and self-documenting, nudging you to deal with edge cases more appropriately while cutting down on the dreaded `NullPointerException`.
 
 ####Prefix Package-Private Classes
 
