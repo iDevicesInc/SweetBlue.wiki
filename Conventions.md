@@ -6,7 +6,7 @@ Wherever possible we return a non-null "dummy" value in place of returning Java'
 
 ####Prefix Package-Private Classes
 
-SweetBlue contains about 100 `.java` files at last count, but only a small portion of these are meant for regular external consumption. To make the latter stand out we prefix the former with P_ for private. The goal is to make the library less scary looking when browsing through files in your IDE or git client, especially for new users. The P_ prefix lets you know that you don't have to worry about it.
+SweetBlue contains about 100 `.java` files at last count, but only a small portion of these are meant for regular external consumption. To make the latter stand out we prefix the former with P_ for private. The goal is to make the library less scary looking when browsing through files in your IDE or git client, especially for new users. The P_ prefix lets you know that you don't have to worry about it. If Java had more flexible access specifiers then these would all go into their own separate package, but alas we are left to dream.
 
 ####Use Callback Structs
 
