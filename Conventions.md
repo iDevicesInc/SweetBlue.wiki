@@ -1,0 +1,20 @@
+This document enumerates some of the conventions this library follows. It's half meant as a reference for internal developers, half for users to better understand the design decisions made. Note that while the codebase uses many standard techniques from Object-Oriented and Functional paradigms, these won't be mentioned because this isn't intended to be a regurgitation of best practices. Rather as a reference for any conventions that may lie outside the norm for the average Java/Android developer.
+
+####`null` Is Bad
+
+Wherever possible we return a non-null "dummy" value in place of returning Java's `null`. Some examples of this are empty strings, empty arrays, and even `enum` objects with `NULL` entries. We believe this makes the API more explicit and self-documenting, nudging you to deal with edge cases more appropriately while cutting down on the dreaded `NullPointerException`.
+
+####Prefix Package-Private Classes
+
+SweetBlue contains about 100 `.java` files at last count, but only a small portion of these are meant for regular external consumption. To make the latter stand out we prefix the former with P_ for private. The goal is to make the library less scary looking when browsing through files in your IDE or git client, especially for new users. The P_ prefix lets you know that you don't have to worry about it.
+
+####Callback Structs
+
+Most callbacks to app-land provide a "struct" that is a simple, read-only wrapper class for all the information you would want about what just happened. A struct's accessors are generally direct, inline-able returners of private member fields. For this reason they forgo the standard `get*()` prefix that one usually uses for getters in Java. Structs provide the following advantages over having the same data as parameters of the callback method itself:
+ * Backwards compatible changes can be made to the struct without affecting the callback method signature.
+ * Structs can have convenience query methods that act on the data they contain.
+ * Documentation tooling (javadoc, IDEs, etc.) works much better with struct members over lone method parameters.
+
+####Avoid Naked Primitives
+
+Instead of `boolean` use an `enum` with two self-descriptive entries. Instead of `double` or `long` for time intervals, use a wrapper class the provides a certain level of type-safety and self-documentation.
