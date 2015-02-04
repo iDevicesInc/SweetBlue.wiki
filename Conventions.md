@@ -19,4 +19,4 @@ Most callbacks to app-land provide a "struct" that is a simple, read-only wrappe
 
 ####Avoid Naked Primitives
 
-Instead of `boolean` use an `enum` with two self-descriptive entries. Instead of `double` or `long` for time intervals, use a wrapper class the provides a certain level of type-safety and self-documentation.
+Instead of `boolean` use an `enum` with two self-descriptive entries. Instead of `double` or `long` for time intervals, use a wrapper class that provides a certain level of type-safety and self-documentation.
