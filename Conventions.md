@@ -10,10 +10,11 @@ SweetBlue contains about 100 `.java` files at last count, but only a small porti
 
 ####Use Callback Structs
 
-Most callbacks to app-land provide a "struct" that is a simple, read-only wrapper class for all the information you would want about what just happened. A struct's accessors are generally direct, compiler-inline-able returners of private final member fields. For brevity's sake they thus forgo the standard `get*()` prefix that one usually uses for getters in Java. Structs provide the following advantages over having the same data as parameters of the callback method itself:
+Most callbacks to app-land provide a "struct" that is a simple, read-only wrapper class for all the information you would want about what just happened. A struct's getter methods are mostly direct, compiler-inline-able returners of private final member fields. For brevity's sake they thus forgo the standard `get*()` prefix that one usually uses for getters in Java. Structs provide the following advantages over having the same data as parameters of the callback method itself:
  * Backwards compatible changes can be made to the struct without affecting the callback method signature.
  * Structs can have convenience query methods that act on the data they contain.
  * Documentation tooling (javadoc, IDEs, etc.) works much better with `class` members over lone method parameters.
+ * Easier for debugging if you can mouse over the struct and see its `toString()` output all at once.
 
 ####Avoid Naked Primitives
 
