@@ -23,4 +23,4 @@ Instead of `boolean` use an `enum` with two self-descriptive entries. Instead of
 
 ####Underscore Usage
 
-Variable and method names sometimes contain an underscore followed by a suffix. This suffix is meant to convey overload psuedo-type information to you, the human developer. For example you might have two variables named `time_seconds` and `time_milliseconds`. So the underscore should always be seen as the delimiter for this soft type information.
+Variable and method names sometimes contain an underscore followed by a suffix. This suffix is meant to convey pseudo-type information on "overloaded" variables and methods to help code readability. For example you might have two variables named `time_seconds` and `time_milliseconds`. So the underscore should always be seen as the delimiter for this soft type information.
