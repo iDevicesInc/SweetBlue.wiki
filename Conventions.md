@@ -1,4 +1,4 @@
-This document enumerates some of the conventions this library follows. It's half meant as a reference for internal developers, half for users to better understand the design decisions made in the public API. Note that while the codebase uses many standard techniques from Object-Oriented and Functional paradigms, these won't be mentioned because this isn't intended to be a regurgitation of best practices. Rather as a reference for any conventions that may lie outside the norm for the average Java/Android developer.
+This document enumerates some of the conventions this library follows. It's half meant as a reference for internal developers, half for users to better understand the design decisions made in the public API. Note that while the codebase uses many standard Object-Oriented and Functional techniques, these won't be mentioned because this isn't intended to be a regurgitation of best practices. Rather as a reference for any conventions that may lie outside the norm for the average Java/Android developer.
 
 ####`null` Is Bad
 
