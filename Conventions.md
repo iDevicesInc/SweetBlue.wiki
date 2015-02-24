@@ -20,7 +20,7 @@ Most callbacks to app-land provide a "struct" that is a simple, read-only wrappe
 
 ####Return Please
 
-Related to [Use Callback Structs], any callback that requires a return value will use a peer static inner class called `Please`.
+Related to [Use Callback Structs](#return-please), any callback that requires a return value will use a peer static inner class called `Please`.
 
 ####Avoid Naked Primitives
 
