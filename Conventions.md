@@ -20,7 +20,10 @@ Most callbacks to app-land provide a "struct" that is a simple, read-only wrappe
 
 ####Return `Please`
 
-Related to [Use Callback Structs](#use-callback-structs) and [Avoid Naked Primitives](#avoid-naked-primitives), any callback that requires a return value will use a peer static inner class called `Please` which will have clearly named static constructor methods, so for example `return Please.retry();` or `return Please.stop();` will be used instead of `return true;` and `return false;`.
+Related to [Use Callback Structs](#use-callback-structs) and [Avoid Naked Primitives](#avoid-naked-primitives), any callback that requires a return value will use a peer static inner class called `Please` which will have clearly named static constructor methods, so for example `return Please.retry();` or `return Please.stop();` will be used instead of `return true;` and `return false;`. This has the following advantages:
+ * Enhanced code readability.
+ * Backwards compatible additions to the `Please` struct can be made, e.g. new methods or overloads of existing ones.
+ * Methods can take further parameters for more flexibility.
 
 ####Avoid Naked Primitives
 
