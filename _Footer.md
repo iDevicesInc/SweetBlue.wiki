@@ -1,0 +1,1 @@
+<img align="right" src="https://github.com/iDevicesInc/SweetBlue/blob/master/scripts/assets/sweetblue_logo.png" />
