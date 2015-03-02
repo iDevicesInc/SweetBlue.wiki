@@ -20,7 +20,7 @@ Most callbacks to app-land provide a "struct" that is a simple, read-only wrappe
  * Easier for debugging if you can mouse over the struct and see its `toString()` output all at once.
  * Avoids huge method signatures that go past viewable screen area.
 
-####Return `Please`
+####Say `Please`
 
 Related to [Use Callback Structs](#use-callback-structs) and [Avoid Naked Primitives](#avoid-naked-primitives), any callback that requires a return value will use a peer static inner class called `Please` which will have clearly named static constructor methods, so for example `return Please.retry();` or `return Please.stop();` will be used instead of `return true;` and `return false;`. This has the following advantages:
  * Enhanced code readability.
