@@ -29,7 +29,7 @@ Related to [Use Callback Structs](#use-callback-structs) and [Avoid Naked Primit
 
 ####Avoid Naked Primitives
 
-Instead of `boolean` use an `enum` with two self-descriptive entries. Instead of `double` or `long` for time intervals, use a wrapper class that provides a certain level of type-safety and self-documentation.
+Instead of `boolean` use an `enum` with two self-descriptive entries. Instead of `double` or `long` for time intervals, use a [wrapper class](https://github.com/iDevicesInc/SweetBlue/blob/master/src/com/idevicesinc/sweetblue/utils/Interval.java) that provides a certain level of type-safety and self-documentation.
 
 ####Underscore Usage
 
