@@ -10,9 +10,9 @@ Overall we believe our avoidance of `null` makes the API more explicit and self-
 
 SweetBlue contains about 100 `.java` files at last count, but only a small portion of these are meant for regular external consumption. To make the latter stand out we prefix the former with P_ for private. The goal is to make the library less scary looking when browsing through files in your IDE or git client, especially for new users. The P_ prefix lets you know that you don't have to worry about it. If Java had more flexible access specifiers then these would all go into their own separate package, but alas we are left to dream.
 
-####Use Callback Structs
+####Use Callback Event Structs
 
-Most callbacks to app-land provide a "struct" that is a simple, read-only wrapper class for all the information you would want about what just happened. A struct's getter methods are mostly direct, compiler-inline-able returners of private final member fields. For brevity's sake they thus forgo the standard `get*()` prefix that one usually uses for getters in Java. Structs provide the following advantages over having the same data as parameters of the callback method itself:
+All callbacks to app-land provide an "event struct" that is a simple, read-only wrapper class for all the information you would want about what just happened. A struct's getter methods are mostly direct, compiler-inline-able returners of private final member fields. For brevity's sake they thus forgo the standard `get*()` prefix that one usually uses for getters in Java. Structs provide the following advantages over having the same data as parameters of the callback method itself:
  * Backwards compatible changes can be made to the struct without affecting the callback method signature.
  * Structs can have convenience query methods that act on the data they contain.
  * Structs can be easily parcelled/unparcelled over networks, between apps, to/from disk, etc., if need be. 
