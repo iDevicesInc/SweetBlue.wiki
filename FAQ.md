@@ -1,6 +1,3 @@
-Frequently Asked Questions
-==========================
-
 ### What open-source license is SweetBlue released under?
 It is released under the [GPLv3](http://www.gnu.org/copyleft/gpl.html). In a nutshell this means that whatever project you're developing using SweetBlue also has to be released under the GPLv3 (or a compatible license), including any other 3rd party libraries you're using. However we understand that many projects cannot comply with this, so we *do* offer proprietary licenses suitable for most commercial projects. Please visit http://idevicesinc.com/sweetblue for more information.
 
