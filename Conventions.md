@@ -27,6 +27,10 @@ Related to [Use Callback Structs](#use-callback-structs) and [Avoid Naked Primit
  * Backwards compatible additions to the `Please` struct can be made, e.g. new methods or overloads of existing ones.
  * Methods can take further parameters for more flexibility.
 
+####Static Polymorphism
+
+This is a fancy term for "naming stuff consistently", and makes us sound smart. SweetBlue strives to have very consistent naming and organizational conventions, such that once you have a bit of experience with some parts of the API, the rest of the API will come naturally without thinking about it. A prominent example of this is the various `*Listener` callbacks that are static inner classes of [BleDevice](https://github.com/iDevicesInc/SweetBlue/blob/master/src/com/idevicesinc/sweetblue/BleDevice.java) and [BleManager](https://github.com/iDevicesInc/SweetBlue/blob/master/src/com/idevicesinc/sweetblue/BleManager.java). These all have the format `<name>Listener` with one method called `onEvent()` that takes a `<name>Event` struct as the sole parameter. For an example see [`BleDevice.StateListener#onEvent(StateEvent)`](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDevice.StateListener.html#onEvent(com.idevicesinc.sweetblue.BleDevice.StateListener.StateEvent).
+
 ####Avoid Naked Primitives
 
 Instead of `boolean` use an `enum` with two self-descriptive entries. Instead of `double` or `long` for time intervals, use a [wrapper class](https://github.com/iDevicesInc/SweetBlue/blob/master/src/com/idevicesinc/sweetblue/utils/Interval.java) that provides a certain level of type-safety and self-documentation.
