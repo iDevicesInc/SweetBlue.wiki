@@ -2,7 +2,7 @@ This document enumerates some of the conventions this library follows. It's half
 
 ####`null` Is Bad
 
-For the most part SweetBlue will never return Java's built-in `null` and will accept `null` as method parameters or configuration options without issues. Instead of returning `null` we use empty strings, empty arrays, `enum` definitions with `NULL` entries, and special "dummy" singleton values whose only purpose is to stand in for otherwise `null` references. Some classes implement an interface [UsesCustomNull](https://github.com/iDevicesInc/SweetBlue/blob/master/src/com/idevicesinc/sweetblue/utils/UsesCustomNull.java) to make this behavior more explicit.
+For the most part SweetBlue will never return Java's built-in `null` and will accept `null` as method parameters or configuration options without issues. Instead of returning `null` we use empty strings, empty arrays, `enum` definitions with `NULL` entries, and special "dummy" singleton values whose only purpose is to stand in for what would otherwise be `null` references. Some classes implement an interface [UsesCustomNull](https://github.com/iDevicesInc/SweetBlue/blob/master/src/com/idevicesinc/sweetblue/utils/UsesCustomNull.java) to make this behavior more explicit.
 
 Overall we believe our avoidance of `null` makes the API more explicit and self-documenting, nudging you to deal with edge cases more appropriately while cutting down on the dreaded `NullPointerException`.
 
