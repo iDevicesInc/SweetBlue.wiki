@@ -8,7 +8,7 @@ No, the codebase for now is identical. The proprietary licenses simply allow you
 We use the popular [Semantic Versioning](http://semver.org/) scheme and release any new version that you would care about [here](https://github.com/iDevicesInc/SweetBlue/releases). If you have purchased a proprietary license then we will e-mail you (if opted in) whenever a new release is available. We strive to keep the master branch stable but keeping up with the latest commits isn't necessary. The [API docs](http://idevicesinc.com/sweetblue/docs/api/) will always reflect the latest commit in master.
 
 ### Why the name "Sweet Blue"?
-It's a play on Android's convention of naming OS releases after sweet foods. Oh, and every other possible play on the words Bluetooth and Android was already taken by other companies or open source projects.
+It's a play on Android's convention of naming OS releases after sweet foods. Oh, and every other possible play on Bluetooth and Android related words was already taken by other companies or open source projects.
 
 ### How can I contribute?
 It's impossible to test against every combination of Android phone, OS version, BLE hardware/firmware, etc., so flushing out those fringe cases that we haven't found yet is very helpful. If you've found a bug in the underlying stack that SweetBlue isn't accounting for (or of course a bug in SweetBlue itself) please post an [issue](https://github.com/iDevicesInc/SweetBlue/issues). We are open to working with you to ship actual hardware back and forth or purchase it if necessary.
