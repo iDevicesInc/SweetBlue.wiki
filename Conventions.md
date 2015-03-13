@@ -38,3 +38,9 @@ Instead of `boolean` use an `enum` with two self-descriptive entries. Instead of
 ####Underscore Usage
 
 Variable and method names sometimes contain an underscore followed by a suffix. This suffix is meant to convey pseudo-type information on "overloaded" variables and methods to help code readability. For example you might have two variables named `time_seconds` and `time_milliseconds`. So the underscore should always be seen as the delimiter for this soft type information.
+
+####Use Constructor Methods
+
+You will notice that many of SweetBlue's classes have private constructors, forcing their creation through constructor methods, usually static ones. The benefits of this are:
+ * Enhances code readability - an aptly named constructor method gives much more context over an actual constructor which only allows differentiation based on input parameters.
+ * Allows for transparent pooling/caching/reuse of returned instances - especially for [@Immutable](https://github.com/iDevicesInc/SweetBlue/blob/master/src/com/idevicesinc/sweetblue/utils/Immutable.java) classes. This can be done in a backwards compatible way as well, meaning a constructor method can heap-allocate in the original release and in the next release return a cached instance and app-code benefits without knowing or caring about the change under the hood.
