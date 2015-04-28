@@ -1,0 +1,45 @@
+The following is a list of devices SweetBlue has been tested against. In the future it will also include specific problems encountered with each device.
+
+Amazon
+------
+ * Fire HD 6 (4th gen)
+ * Fire HD 7 (4th gen)
+ * Fire HDX 8.9 (4th gen)
+
+Google
+------
+ * Nexus 6
+ * Nexus 9
+ * Nexus™ 4
+ * Nexus™ 5
+ * Nexus™ 7 (2nd gen 2013 ver. )
+
+HTC
+---
+ * HTC One® (M7)
+ * HTC One® (M8)
+
+LG
+--
+ * G3
+
+Motorola
+--------
+ * Moto G
+ * Moto X
+
+Samsung
+-------
+ * Galaxy Note 3
+ * Galaxy Note 4
+ * Galaxy S®3
+ * Galaxy S®4
+ * Galaxy S®5
+ * Galaxy Tab 4
+ * Galaxy Tab Pro 12.2
+ * Galaxy Tab Pro 8.4
+
+Sony
+----
+ * Xperia™ Z
+ * Xperia™ Z Ultra
