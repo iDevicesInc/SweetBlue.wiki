@@ -1,4 +1,4 @@
-The following is a list of devices SweetBlue has been tested against. In the future it will also include specific problems encountered with each device.
+The following is a list of devices that SweetBlue has been tested against. In the future it will also include specific problems encountered with each device.
 
 Amazon
 ------
