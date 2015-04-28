@@ -5,3 +5,4 @@ Here you'll find:
  * Some [Troubleshooting](Troubleshooting) steps for both developers and end-users.
  * A few [Issues](Android-BLE-Issues) you will run into should you decide to ditch SweetBlue and do things on your own.
  * Some of the [Conventions](Conventions) we use in the internal codebase and public API.
+ * The [Android devices](Tested-Devices) that SweetBlue has been tested against.
