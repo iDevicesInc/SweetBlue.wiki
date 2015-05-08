@@ -2,7 +2,7 @@ Developing a BLE application on Android can be frustrating even under the best o
  * Restarting the phone is usually the quickest and most effective option and has to be done occasionally no matter what.
  * Restarting the peripheral hardware can also be a good step to perform regularly. Factory reset and take out batteries for a second or two to be sure.
  * `BleManager` has a `reset()` method that can help alleviate certain issues. You may want to attach this method to a button in your app in a "Settings" or "Help" screen.
- * Make sure you're using the latest [release](https://github.com/iDevicesInc/SweetBlue/releases) of SweetBlue. New Android phones are always coming out and we're always finding new quirks that SweetBlue can cleanly work around under the hood. For end-users, make sure they're on the latest version of your app.
+ * Make sure you're using the latest [release](http://idevicesinc.com/sweetblue/#tryit) of SweetBlue. New Android phones are always coming out and we're always finding new quirks that SweetBlue can cleanly work around under the hood. For end-users, make sure they're on the latest version of your app.
  * Make sure the device you're trying to connect to is powered on and actually in an advertising/connectable mode. Often this means some kind of blinking light on the hardware.
  * Make sure the device you *think* you're connecting to is actually the device you're connecting to. In a development environment with a bunch of other bluetooth devices around it can get confusing. Good practice is to have the MAC address both on a small sticky somewhere on the peripheral and also displayed in your app's UI (debug UI if need be).
  * Stop all other bluetooth apps on the phone. The radio can get overloaded pretty easily.
