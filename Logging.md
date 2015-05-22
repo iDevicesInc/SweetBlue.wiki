@@ -1,0 +1,7 @@
+NOTE: Work in Progress
+
+SweetBlue has three kinds of logging capabilities. The first type is specific to the internals of the library and primarily logs events related to the priority job queue that’s used to serialize all interaction with the native stack. Currently this is piped to Android’s “logcat”, which is a circular in-memory buffer on the OS which is basically only retrievable through a command line interface while the device is plugged. SweetBlue’s logging can be piped anywhere though.
+
+The second type are affectionately called “UhOhs” in SweetBlue lingo, and are events that are thrown whenever SweetBlue detects an anomaly in the underlying stack, with a suggestion for what can be done about it (either nothing, BLE restart, or phone restart). Currently app-land is responsible for logging these only if it wants to, but it’s very easy to convert the event to a string and pipe it wherever you want.
+
+The third type are just general events dispatched by SweetBlue, ConnectionFail, StateChange (both per device, and for ble as a whole), discovery change, etc. Again app-land is responsible for listening to these and logging them only if it wants to, but again very easy to convert to string and pipe wherever.
