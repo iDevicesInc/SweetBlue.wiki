@@ -5,3 +5,5 @@ SweetBlue has three kinds of logging capabilities. The first type is specific to
 The second type are affectionately called “UhOhs” in SweetBlue lingo, and are events that are thrown whenever SweetBlue detects an anomaly in the underlying stack, with a suggestion for what can be done about it (either nothing, BLE restart, or phone restart). Currently app-land is responsible for logging these only if it wants to, but it’s very easy to convert the event to a string and pipe it wherever you want.
 
 The third type are just general events dispatched by SweetBlue, ConnectionFail, StateChange (both per device, and for ble as a whole), discovery change, etc. Again app-land is responsible for listening to these and logging them only if it wants to, but again very easy to convert to string and pipe wherever.
+
+In general SweetBlue is very helpful about converting the "alphabet soup" that usually coincides with BLE development into human-readable strings. Things like UUIDs, Thread IDs, status codes, and states are all converted (or easily convertible) to names.
