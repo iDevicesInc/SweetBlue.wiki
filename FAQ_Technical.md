@@ -1,3 +1,6 @@
+### Do you have a general FAQ? This stuff is too technical.
+[Yes!](FAQ_General)
+
 ### Are Java Docs hosted somewhere?
 http://idevicesinc.com/sweetblue/docs/api/
 
