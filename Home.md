@@ -2,6 +2,7 @@ Welcome to the sweet SweetBlue wiki!
 
 Here you'll find:
  * Our [FAQ](FAQ_General) for general questions.
+ * Our [FAQ](FAQ_Technical) for technical questions.
  * Some [Troubleshooting](Troubleshooting) steps for both developers and end-users.
  * A few [Issues](Android-BLE-Issues) you will run into should you decide to ditch SweetBlue and do things on your own.
  * Some of the [Conventions](Conventions) we use in the internal codebase and public API.
