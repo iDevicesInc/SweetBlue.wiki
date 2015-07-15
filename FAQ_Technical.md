@@ -32,3 +32,6 @@ http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceCon
 
 ### If I have a known MAC address can I avoid scanning and just connect directly?
 Yes, see http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#newDevice(java.lang.String)
+
+### What's the maximum amount of data you can write to a characteristic at a time?
+Generally 20 bytes. This is a limitation imposed by the BLE specification. However, SweetBlue also has support for BLE's reliable write mechanism, which essentially breaks up writes greater than 20 bytes into individual packets where they're reassembled on the peripheral side and treated as one atomic chunk. In practice this is of limited use though because (a) it requires the firmware to implement such, and (b) doesn't usually work anyway. It's there to try though!
