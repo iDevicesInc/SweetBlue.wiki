@@ -31,4 +31,4 @@ http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceCon
 http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectRequestFilter_shortTerm
 
 ### If I have a known MAC address can I avoid scanning and just connect directly?
-Yes, see http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html##newDevice(java.lang.String)
+Yes, see http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#newDevice(java.lang.String)
