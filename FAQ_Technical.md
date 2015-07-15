@@ -1,2 +1,28 @@
-### Are Java Docs hosted somewhere so that I can browse the API?
+### Are Java Docs hosted somewhere?
 http://idevicesinc.com/sweetblue/docs/api/
+
+### Does SweetBlue cleanly handle multiple device connections simultaneously?
+Yes, this was one of the primary purposes for its creation.
+
+### What is SweetBlue's threading model?
+Doing multi-threading in Java can be a huge source of bugs, so we made a deliberate decision to force the API such that it can only be called from the main thread (similar to Android's View library), and operation results are posted back to the main thread through asynchronous callbacks only. The model should be very familiar if you have any experience with JavaScript, for example. Under the hood of course SweetBlue does some multi-threading, but this is all hidden from you.
+
+### How is reconnection handled?
+In order to understand some of the decisions behind reconnect logic, one must first understand that disconnects can happen *very* frequently on Android even under the best of conditions. You may sometimes gets disconnects every few seconds even though you can trivially reconnect.
+
+So, When a disconnect occurs a BleDevice enters a state called RECONNECTING_SHORT_TERM. See docs here:
+
+http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#RECONNECTING_SHORT_TERM
+
+What this means is that SweetBlue temporarily hides the fact that the device actually disconnected while it tries to silently reconnect for several seconds. If this silent reconnection fails, a BleDevice notifies your app code of the disconnect and enters a state called:
+
+http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#RECONNECTING_LONG_TERM
+
+This means the device will automatically try connecting again and again until, e.g. it comes back into range. Overall by default SweetBlue is pretty aggressive about reconnecting due to how often random disconnects can occur even under the best of conditions. The short term reconnect is meant to hide the annoying transient disconnects from you, while the long term is a convenience to re-establish connection after legitimate disconnects (e.g. from out of range) as soon as possible.
+
+You can control the reconnect behavior through the following if the defaults don’t work for your situation:
+
+http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectPersistFilter_longTerm
+http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectRequestFilter_longTerm
+http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectPersistFilter_shortTerm
+http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectRequestFilter_shortTerm
