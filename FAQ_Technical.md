@@ -10,7 +10,7 @@ Doing multi-threading in Java can be a huge source of bugs, so we made a deliber
 ### How is reconnection handled?
 In order to understand some of the decisions behind reconnect logic, one must first understand that disconnects can happen *very* frequently on Android even under the best of conditions. You may sometimes gets disconnects every few seconds even though you can trivially reconnect immediately afterwards.
 
-So, When a disconnect occurs a BleDevice enters a state called RECONNECTING_SHORT_TERM. See docs here:
+So, when a disconnect occurs a BleDevice enters a state called RECONNECTING_SHORT_TERM. See docs here:
 
 http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#RECONNECTING_SHORT_TERM
 
