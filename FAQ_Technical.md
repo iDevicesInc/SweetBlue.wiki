@@ -8,7 +8,7 @@ Yes, this was one of the primary purposes for its creation.
 Doing multi-threading in Java can be a huge source of bugs, so we made a deliberate decision to force the API such that it can only be called from the main thread (similar to Android's View library), and operation results are posted back to the main thread through asynchronous callbacks only. The model should be very familiar if you have any experience with JavaScript, for example. Under the hood of course SweetBlue does some multi-threading, but this is all hidden from you.
 
 ### How is reconnection handled?
-In order to understand some of the decisions behind reconnect logic, one must first understand that disconnects can happen *very* frequently on Android even under the best of conditions. You may sometimes gets disconnects every few seconds even though you can trivially reconnect.
+In order to understand some of the decisions behind reconnect logic, one must first understand that disconnects can happen *very* frequently on Android even under the best of conditions. You may sometimes gets disconnects every few seconds even though you can trivially reconnect immediately afterwards.
 
 So, When a disconnect occurs a BleDevice enters a state called RECONNECTING_SHORT_TERM. See docs here:
 
