@@ -2,7 +2,7 @@
 [Yes!](FAQ_General)
 
 ### SweetBlue seems great and all but I'm still having trouble connecting and staying connected...what can I do?
-There are dozens of variables involved with achieving and maintaining a stable connection, many of which are outside of SweetBlue's control. Your best best is to exhaustively go through our [Troubleshooting](Troubleshooting) steps and see if anything helps.
+There are dozens of variables involved with achieving and maintaining a stable connection, many of which are outside of SweetBlue's control. Your best best is to go through our [Troubleshooting](Troubleshooting) steps and see if anything helps.
 
 ### Are Java Docs hosted somewhere?
 http://idevicesinc.com/sweetblue/docs/api/
