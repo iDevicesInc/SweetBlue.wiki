@@ -21,19 +21,11 @@ Doing multi-threading in Java can be a huge source of bugs, so we made a deliber
 ### How is reconnection handled?
 In order to understand some of the decisions behind reconnect logic, one must first understand that disconnects can happen *very* frequently on Android even under the best of conditions. You may sometimes gets disconnects every few seconds even though you can trivially reconnect immediately afterwards.
 
-So, when a disconnect occurs a BleDevice enters a state called RECONNECTING_SHORT_TERM. See docs here:
+So, when a disconnect occurs a BleDevice enters a state called [RECONNECTING_SHORT_TERM](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#RECONNECTING_SHORT_TERM). What this means is that SweetBlue temporarily hides the fact that the device actually disconnected while it tries to silently reconnect for several seconds. If this silent reconnection fails, a BleDevice notifies your app code of the disconnect and enters a state called [RECONNECTING_LONG_TERM](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html). This means the device will automatically try connecting again and again until, e.g. it comes back into range. Overall by default SweetBlue is pretty aggressive about reconnecting due to how often random disconnects can occur even under the best of conditions. The short term reconnect is meant to hide the annoying transient disconnects from you, while the long term is a convenience to re-establish connection after legitimate disconnects (e.g. from going out of range) as soon as possible.
 
-http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#RECONNECTING_SHORT_TERM
+You can control the reconnect behavior through a [ReconnectFilter](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleNodeConfig.html#reconnectFilter) if the defaults don’t work for your situation:
 
-What this means is that SweetBlue temporarily hides the fact that the device actually disconnected while it tries to silently reconnect for several seconds. If this silent reconnection fails, a BleDevice notifies your app code of the disconnect and enters a state called:
 
-http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#RECONNECTING_LONG_TERM
-
-This means the device will automatically try connecting again and again until, e.g. it comes back into range. Overall by default SweetBlue is pretty aggressive about reconnecting due to how often random disconnects can occur even under the best of conditions. The short term reconnect is meant to hide the annoying transient disconnects from you, while the long term is a convenience to re-establish connection after legitimate disconnects (e.g. from going out of range) as soon as possible.
-
-You can control the reconnect behavior through the following if the defaults don’t work for your situation:
-
-http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleNodeConfig.html#reconnectFilter
 
 ### If I have a known MAC address can I avoid scanning and just connect directly?
 Yes, see http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#newDevice(java.lang.String).
