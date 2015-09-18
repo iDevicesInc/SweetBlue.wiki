@@ -33,10 +33,7 @@ This means the device will automatically try connecting again and again until, e
 
 You can control the reconnect behavior through the following if the defaults don’t work for your situation:
 
-http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectPersistFilter_longTerm
-http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectRequestFilter_longTerm
-http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectPersistFilter_shortTerm
-http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceConfig.html#reconnectRequestFilter_shortTerm
+http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleNodeConfig.html#reconnectFilter
 
 ### If I have a known MAC address can I avoid scanning and just connect directly?
 Yes, see http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#newDevice(java.lang.String).
