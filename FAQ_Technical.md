@@ -23,9 +23,7 @@ In order to understand some of the decisions behind reconnect logic, one must fi
 
 So, when a disconnect occurs a BleDevice enters a state called [RECONNECTING_SHORT_TERM](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#RECONNECTING_SHORT_TERM). What this means is that SweetBlue temporarily hides the fact that the device actually disconnected while it tries to silently reconnect for several seconds. If this silent reconnection fails, a BleDevice notifies your app code of the disconnect and enters a state called [RECONNECTING_LONG_TERM](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html). This means the device will automatically try connecting again and again until, e.g. it comes back into range. Overall by default SweetBlue is pretty aggressive about reconnecting due to how often random disconnects can occur even under the best of conditions. The short term reconnect is meant to hide the annoying transient disconnects from you, while the long term is a convenience to re-establish connection after legitimate disconnects (e.g. from going out of range) as soon as possible.
 
-You can control the reconnect behavior through a [ReconnectFilter](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleNodeConfig.html#reconnectFilter) if the defaults don’t work for your situation:
-
-
+You can control the reconnect behavior through a [ReconnectFilter](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleNodeConfig.html#reconnectFilter) if the defaults don’t work for your situation.
 
 ### If I have a known MAC address can I avoid scanning and just connect directly?
 Yes, see http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#newDevice(java.lang.String).
@@ -42,3 +40,6 @@ Some examples of when you would use transactions:
 
 ### Is BleManager a singleton?
 Funny you should ask. Why yes it is. When you call [BleManager.get(Context)](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#get-android.content.Context-) for the first time, this is when the BleManager is actually created. Subsequent calls simply retrieve this already-created instance, no matter what Context you pass. In other words, even if you call this getter from one Activity then another, you're still getting the same actual BleManager instance. We weren't ecstatic about making this a singleton, but *not* doing so just clashed too much with Android's API underneath which also uses singletons.
+
+### What is the difference between [CONNECTING_OVERALL](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#CONNECTING_OVERALL) and [CONNECTING](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#CONNECTING)?
+[CONNECTING_OVERALL](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#CONNECTING_OVERALL) is the "master" state that encompasses [CONNECTING](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#CONNECTING), [DISCOVERING_SERVICES](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#DISCOVERING_SERVICES), [AUTHENTICATING](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#AUTHENTICATING), and [INITIALIZING](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleDeviceState.html#INITIALIZING).
