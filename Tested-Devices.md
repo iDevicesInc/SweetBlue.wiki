@@ -35,6 +35,7 @@ Samsung
  * Galaxy S®3
  * Galaxy S®4
  * Galaxy S®5
+ * Galaxy S®6
  * Galaxy Tab 4
  * Galaxy Tab Pro 12.2
  * Galaxy Tab Pro 8.4
