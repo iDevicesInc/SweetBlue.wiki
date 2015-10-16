@@ -15,6 +15,7 @@ This is a short list of issues you will encounter if you try to use the native A
 * Native “reconnect” method doesn’t really work at all on any device for any real-world scenario. Have to manage your own reconnect loop and your own CPU wake-lock.
 
 ### Scanning Issues
+* See [Android M Issues](https://github.com/iDevicesInc/SweetBlue/wiki/Android-BLE-Issues#android-m-issues) for M-specific scanning challenges.
 * BLE scanning pre-Lollipop and post-Lollipop are entirely different APIs that you have to manage differently, gating lots of logic by runtime checks on the Android build version.
 * BLE scanning can fail for no reason and you’re left without the ability to discover advertising devices unless you back-up to using classic discovery, which is a different and harder-to-manage API.
 * When BLE scanning fails once it can still succeed a short time afterwards so it makes sense to put this on a retry loop separated by a few hundred milliseconds on a separate thread.
