@@ -22,6 +22,7 @@ HTC
 LG
 --
  * G3
+ * G4
 
 Motorola
 --------
