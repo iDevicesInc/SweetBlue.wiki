@@ -10,6 +10,9 @@ http://idevicesinc.com/sweetblue/docs/api/
 ### Does SweetBlue cleanly handle multiple device connections simultaneously?
 Yes, this was one of the primary purposes for its creation.
 
+### Why does SweetBlue default to PRE-LOLLIPOP when scanning?
+We made this change in version 2.51.45, because we found that the newer scanning API introduced in Lollipop simply doesn't work nearly as well as the pre-Lollipop API. Devices just weren't being found as often, and as reliably as the pre-lollipop API. You can check this issue out for more information: https://code.google.com/p/android/issues/detail?id=82463
+
 ### What happens when my app is backgrounded?
 If you're connected to a device the Android operating system seems to hold some kind of implicit wake lock that prevents it from going to sleep and disconnecting your peripheral. This is automatic and doesn't require any permissions or programmatic intervention.
 
