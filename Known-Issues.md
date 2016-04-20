@@ -1,0 +1,3 @@
+## Samsung Galaxy S7 running Marshmallow ##
+
+ The S7 has a new feature called "Nearby device scanning". If this is on, it uses BLE to scan for nearby devices. This uses BLE **even if bluetooth is turned off in settings**. It interferes with scan results in unpredictable ways when using the pre-lollipop scanning API (which is what SweetBlue currently uses by default, or if you use BleScanMode.AUTO). To get around the issue, either turn off the feature, or use BleScanMode.POST_LOLLIPOP for the S7.
