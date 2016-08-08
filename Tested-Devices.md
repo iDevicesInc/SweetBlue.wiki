@@ -8,8 +8,10 @@ Amazon
 
 Google
 ------
- * Nexus 6
- * Nexus 9
+ * Nexus™ 6P
+ * Nexus™ 5X
+ * Nexus™ 6
+ * Nexus™ 9
  * Nexus™ 4
  * Nexus™ 5
  * Nexus™ 7 (2nd gen 2013 ver. )
@@ -22,7 +24,8 @@ HTC
 LG
 --
  * G3
- * G4
+ * G4 / G4 Stylus
+ * G5
 
 Motorola
 --------
@@ -37,6 +40,7 @@ Samsung
  * Galaxy S®4
  * Galaxy S®5
  * Galaxy S®6
+ * Galaxy S®7
  * Galaxy Tab 4
  * Galaxy Tab Pro 12.2
  * Galaxy Tab Pro 8.4
