@@ -20,6 +20,7 @@ HTC
 ---
  * HTC One® (M7)
  * HTC One® (M8)
+ * HTC One® (M10)
 
 LG
 --
