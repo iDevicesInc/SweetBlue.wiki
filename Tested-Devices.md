@@ -26,11 +26,17 @@ LG
  * G3
  * G4 / G4 Stylus
  * G5
+ * V10
 
 Motorola
 --------
  * Moto G
  * Moto X
+
+OnePlus
+-------
+
+ * One
 
 Samsung
 -------
