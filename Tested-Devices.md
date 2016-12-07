@@ -39,7 +39,7 @@ Motorola
 OnePlus
 -------
 
- * One
+ * OnePlus2
 
 Samsung
 -------
