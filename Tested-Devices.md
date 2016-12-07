@@ -15,6 +15,7 @@ Google
  * Nexus™ 4
  * Nexus™ 5
  * Nexus™ 7 (2nd gen 2013 ver. )
+ * Pixel™
 
 HTC
 ---
@@ -33,6 +34,7 @@ Motorola
 --------
  * Moto G
  * Moto X
+ * Moto X Pure Edition
 
 OnePlus
 -------
@@ -43,6 +45,7 @@ Samsung
 -------
  * Galaxy Note 3
  * Galaxy Note 4
+ * Galaxy Note 7
  * Galaxy S®3
  * Galaxy S®4
  * Galaxy S®5
