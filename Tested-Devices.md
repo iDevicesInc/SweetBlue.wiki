@@ -6,6 +6,10 @@ Amazon
  * Fire HD 7 (4th gen)
  * Fire HDX 8.9 (4th gen)
 
+BLU
+------
+ * Studio M HD
+
 Google
 ------
  * Nexus™ 6P
