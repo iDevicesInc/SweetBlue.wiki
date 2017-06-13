@@ -19,7 +19,11 @@ If you're connected to a device the Android operating system seems to hold some 
 If you're *not* connected to a device, the operating system will treat your app like any other. If you need your app to stay awake in order to scan then you may need to manage your own wake lock. See http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#pushWakeLock() and http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#popWakeLock() for helper methods that can aid you here.
 
 ### What is SweetBlue's threading model?
+Default behavior:
 Doing multi-threading in Java can be a huge source of bugs, so we made a deliberate decision to force the API such that it can only be called from the main thread (similar to Android's View library), and operation results are posted back to the main thread through asynchronous callbacks only. In fact if you try to call most functions from other threads you will get blasted with [WrongThreadError](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/utils/WrongThreadError.html). The model should be very familiar if you have any experience with JavaScript, for example. Under the hood of course SweetBlue does some multi-threading, but this is all hidden from you.
+
+However, as of 2.52.X, SweetBlue can (and probably should) be run on a background thread. This is achieved by setting http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManagerConfig#runOnMainThread to false. This change results in better performance of the UI thread (especially on Samsungs, which love to spam logcat while scanning).
+
 
 ### How is reconnection handled?
 In order to understand some of the decisions behind reconnect logic, one must first understand that disconnects can happen *very* frequently on Android even under the best of conditions. You may sometimes gets disconnects every few seconds even though you can trivially reconnect immediately afterwards.
