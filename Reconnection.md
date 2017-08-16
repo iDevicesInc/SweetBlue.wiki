@@ -4,7 +4,7 @@ There are two different interfaces for dealing with reconnecting devices.
 
 ## ConnectionFailListener
 
-If a connection to a device fails (either the raw BLE connection, or if service discovery fails), then SweetBlue looks at the Please that is returned from the ConnectionFailListener to know what to do. If you do not explicitly set a listener, the default is used (DefaultConnectionFailListener), which retries twice before giving up.
+If a connection to a device fails (either the raw BLE connection, or if service discovery fails if the option BleManagerConfig.connectFailRetryConnectingOverall is set to true), then SweetBlue looks at the Please that is returned from the ConnectionFailListener to know what to do. If you do not explicitly set a listener, the default is used (DefaultConnectionFailListener), which retries twice before giving up.
 
 ## ReconnectFilter
 
