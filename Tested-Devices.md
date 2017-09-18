@@ -27,6 +27,10 @@ HTC
  * HTC One® (M8)
  * HTC One® (M10)
 
+Huawei
+---
+ * P8 Lite
+
 LG
 --
  * G3
