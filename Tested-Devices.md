@@ -33,12 +33,14 @@ LG
  * G4 / G4 Stylus
  * G5
  * V10
+ * Stylo 2
 
 Motorola
 --------
  * Moto G
  * Moto X
  * Moto X Pure Edition
+ * Droid Turbo
 
 OnePlus
 -------
@@ -56,6 +58,7 @@ Samsung
  * Galaxy S®6
  * Galaxy S®7
  * Galaxy S®8
+ * Galaxy S®8 Plus
  * Galaxy Tab 4
  * Galaxy Tab Pro 12.2
  * Galaxy Tab Pro 8.4
