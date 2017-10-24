@@ -20,6 +20,7 @@ Google
  * Nexus™ 5
  * Nexus™ 7 (2nd gen 2013 ver. )
  * Pixel™
+ * Pixel™ 2
 
 HTC
 ---
