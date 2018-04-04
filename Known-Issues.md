@@ -13,3 +13,5 @@ Bug report: [https://issuetracker.google.com/issues/70619940](https://issuetrack
 See this commit: [https://android.googlesource.com/platform/packages/apps/Bluetooth/+/319aeae6f4ebd13678b4f77375d1804978c4a1e1](https://android.googlesource.com/platform/packages/apps/Bluetooth/+/319aeae6f4ebd13678b4f77375d1804978c4a1e1)
 
 We've created a feature request to allow for wildcards in the built-in ScanFilter class, to allow for more flexible scanning. [https://issuetracker.google.com/issues/77544858](https://issuetracker.google.com/issues/77544858)
+
+For release 2.52.16, we have added a hack to get around this problem. However, it's possible the hack will stop working in future OS releases.
