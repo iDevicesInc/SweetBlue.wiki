@@ -5,6 +5,17 @@ This is a short list of issues you will encounter if you try to use the native A
 * Low-Energy scanning only returns results if (A) Location permissions are in your manifest, (B) new so-called "runtime permissions" are enabled (https://developer.android.com/training/permissions/index.html), and (C) Location services are on. (B) is a new requirement in Android M that forces a user to confirm "dangerous" permissions granted by (A). If (A) and (B) are fulfilled but (C) is not, SweetBlue falls back to classic discovery mode, which only returns device name and mac address as opposed to full advertising packets, but is better than nothing (for example if your device's name never changes and is somewhat unique, it may be enough to filter on - alternatively if you somehow know all the possible mac addresses of your devices or some pattern you could filter on that too). If either (A) or (B) are not enabled no scanning will work at all. As for why location is needed, technically your location could be ascertained by receiving advertising packets from bluetooth devices with known geographic locations. See [BleManager.startScan()](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/BleManager.html#startScan-com.idevicesinc.sweetblue.utils.Interval-com.idevicesinc.sweetblue.BleManagerConfig.ScanFilter-com.idevicesinc.sweetblue.BleManager.DiscoveryListener-) for more details. Anyway, [BluetoothEnabler](http://idevicesinc.com/sweetblue/docs/api/com/idevicesinc/sweetblue/utils/BluetoothEnabler.html) guides you effortlessly through this painful process of making sure everything's enabled.
 * `BluetoothAdapter` now has 3 private states in addition to the public states `STATE_ON`, `STATE_TURNING_OFF`, `STATE_OFF`, and `STATE_TURNING_ON`. They are called `STATE_BLE_TURNING_ON`, `STATE_BLE_ON`, and `STATE_BLE_TURNING_OFF`. You might think they are private so not a problem, don't have to worry about it. Wrong. These states can randomly slip in through your `BroadcastReceiver` listening for `BluetoothAdapter.ACTION_STATE_CHANGED` so you must be aware of them. The further problem is the random part. So in addition to keying off `BroadcastReceiver`, you must manually poll `BluetoothAdapter.getLeState()` (which is a private method so you have to use reflection) in order to normalize the order and timing for these hidden state transitions. Needless to say, there are a lot of tricky edge cases here.
 
+### Scan Results on Android 8.1 ##
+* Android 8.1 brought about an undocumented "feature" for battery saving. If you have a scan running without their built-in ScanFilter class, you will not get any scan results if the screen is off (regardless if you have a foreground service running). SweetBlue has bypassed using the built-in ScanFilter class, as originally we found it to not work very well, and was very restrictive.
+
+* Bug report: [https://issuetracker.google.com/issues/70619940](https://issuetracker.google.com/issues/70619940) (Marked won't fix)
+
+* See this commit: [https://android.googlesource.com/platform/packages/apps/Bluetooth/+/319aeae6f4ebd13678b4f77375d1804978c4a1e1](https://android.googlesource.com/platform/packages/apps/Bluetooth/+/319aeae6f4ebd13678b4f77375d1804978c4a1e1)
+
+* We've created a feature request to allow for wildcards in the built-in ScanFilter class, to allow for more flexible scanning. [https://issuetracker.google.com/issues/77544858](https://issuetracker.google.com/issues/77544858)
+
+* For release 2.52.16, we have added a hack to get around this problem. However, it's possible the hack will stop working in future OS releases.
+
 ### Connection Issues
 * Random disconnects happen. They happen a lot. In some situations you can expect a disconnect every few minutes regardless of signal strength. You need to have very robust reconnect logic for user experience not to suffer.
 * When connecting to a device you must pass a mysterious Boolean flag called “autoConnect”. For some phone and ble device combinations this Boolean has to be true, for others false. For others true is more consistently successful but slower to connect. For robust connection flow you have to basically experiment at runtime, on the fly, trying different combinations until you get successful connection, and then remember that setting for subsequent connection attempts.
@@ -61,14 +72,3 @@ This is a short list of issues you will encounter if you try to use the native A
 
 ### OnePlus OnePlus2 and Motorola Moto X Pure ##
 * While these devices will allow you to set a larger MTU size, when you try to write a larger payload, it will result in a write time out. From testing, 50 is the largest size that will reliably work.
-
-### Scan Results on Android 8.1 ##
-* Android 8.1 brought about an undocumented "feature" for battery saving. If you have a scan running without their built-in ScanFilter class, you will not get any scan results if the screen is off (regardless if you have a foreground service running). SweetBlue has bypassed using the built-in ScanFilter class, as originally we found it to not work very well, and was very restrictive.
-
-* Bug report: [https://issuetracker.google.com/issues/70619940](https://issuetracker.google.com/issues/70619940) (Marked won't fix)
-
-* See this commit: [https://android.googlesource.com/platform/packages/apps/Bluetooth/+/319aeae6f4ebd13678b4f77375d1804978c4a1e1](https://android.googlesource.com/platform/packages/apps/Bluetooth/+/319aeae6f4ebd13678b4f77375d1804978c4a1e1)
-
-* We've created a feature request to allow for wildcards in the built-in ScanFilter class, to allow for more flexible scanning. [https://issuetracker.google.com/issues/77544858](https://issuetracker.google.com/issues/77544858)
-
-* For release 2.52.16, we have added a hack to get around this problem. However, it's possible the hack will stop working in future OS releases.
