@@ -37,7 +37,9 @@ LG
  * G3
  * G4 / G4 Stylus
  * G5
+ * G6
  * V10
+ * V30
  * Stylo 2
 
 Motorola
@@ -51,12 +53,14 @@ OnePlus
 -------
 
  * OnePlus2
+ * OnePlus 5T
 
 Samsung
 -------
  * Galaxy Note 3
  * Galaxy Note 4
  * Galaxy Note 7
+ * Galaxy Note 8
  * Galaxy S®3
  * Galaxy S®4
  * Galaxy S®5
