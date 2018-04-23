@@ -1,5 +1,7 @@
 This is a short list of issues you will encounter if you try to use the native Android BLE stack directly…
 
+For a Japanese translation of this page, visit [https://qiita.com/KentaHarada/items/44d715b3f94f80ca0b18](https://qiita.com/KentaHarada/items/44d715b3f94f80ca0b18)
+
 ### Android 8.1 Issues
 **Scanning Issues**
 * Android 8.1 brought about an undocumented "feature" for battery saving. If you have a scan running without their built-in ScanFilter class, you will not get any scan results if the screen is off (regardless if you have a foreground service running). SweetBlue has bypassed using the built-in ScanFilter class, as originally we found it to not work very well, and was very restrictive.
